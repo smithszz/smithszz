@@ -1,3 +1,11 @@
+[![Banner](https://notreadme.onrender.com/api/readme?username=smithszz&theme=cyber&lang=pt-BR)](https://notreadme.onrender.com/api/readme?username=smithszz&theme=cyber&lang=pt-BR)
+
+
+
+
+
+
+
 <div align="center">
 
 # Olá, eu sou o Giu! 👋
