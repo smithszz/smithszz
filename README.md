@@ -1,19 +1,11 @@
-[![Banner](https://notreadme.onrender.com/api/readme?username=smithszz&theme=cyber&lang=pt-BR)](https://notreadme.onrender.com/api/readme?username=smithszz&theme=cyber&lang=pt-BR)
-
-
-
-
-
-
-
 <div align="center">
 
-# Olá, eu sou o Giu! 👋
+# Olá, eu sou o giuzaum! 👋
 
 **Desenvolvedor |  Entusiasta de Tecnologia**
 
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/smithszz)
-[![Discord](https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/obcwcado)
+[![Discord](https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/giuzaum)
 
 </div>
 
@@ -21,7 +13,7 @@
 
 ## 🚀 Sobre Mim
 
-Desenvolvedor apaixonado por criar soluções inovadoras e resolver problemas básicos. Adoro explorar novas tecnologias e sempre estou em busca de aprender algo novo. Quando não estou codando, você me encontra jogando ou estudando tirando boas notas kk. :3
+Desenvolvedor apaixonado por criar soluções inovadoras e resolver problemas básicos. Adoro explorar novas tecnologias e sempre estou em busca de aprender algo novo. Quando não estou codando, você me encontra no discord :3
 
 **"Código limpo, java, ideias inovadoras"** ☕
 
@@ -62,26 +54,12 @@ Desenvolvedor apaixonado por criar soluções inovadoras e resolver problemas b�
 
 ##  Projetos em Destaque
 
-###  🐧 Smith AntiCheat
+###  🐧 Rede Style
 **Solução Base para Servidores Minecraft** | `Java` `Maven'
 
-O Smith AntiCheat é um sistema de detecção e proteção desenvolvido especialmente para servidores Minecraft que utilizam JDK 17 e são executados sobre o Panda Spigot. Projetado como uma base sólida para projetos avançados, ele garante estabilidade, performance e facilidade de expansão.
+A RedeStyle é 1 servidor Minecraft Projetado como uma base sólida para projetos avançados, ele garante estabilidade, performance e facilidade de expansão.
 
-[![Ver Projeto](https://img.shields.io/badge/Ver_Projeto-000000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/smithszz/Smith-AntiCheat)
-
-###  Bio Website
-**smithszz.github.io** | `HTML5` `CSS` `JavaScript`
-
-Um site bio estilo Discord com diversos efeitos visuais e interativos. Este projeto replica a interface de perfil do Discord com um toque personalizado, incluindo animações, música de fundo e efeitos visuais únicos.
-
-[![Ver Projeto](https://img.shields.io/badge/Ver_Projeto-000000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/smithszz/smithszz.github.io)
-
-###  ItsCrazy
-**Rede de Servidores Minecraft** | `Java` `Curioso :3`
-
-Repositório oficial da ItsCrazy.com.br, rede de servidores minecraft, atualmente focada no Survival Realm 
-
-[![Saber Mais](https://img.shields.io/badge/Saber_Mais-000000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ItsCrazy-Com-Br)
+[![Ver Projeto](https://img.shields.io/badge/Ver_Projeto-000000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/RedeStyle)
 
 ---
 
@@ -91,7 +69,7 @@ Repositório oficial da ItsCrazy.com.br, rede de servidores minecraft, atualment
 
 **Sempre aberto para conversas sobre tecnologia, projetos colaborativos ou apenas trocar uma ideia!**
 
-[![Discord](https://img.shields.io/badge/Discord-smithszz-7289DA?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/smithszz)
+[![Discord](https://img.shields.io/badge/Discord-giuzaum-7289DA?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/giuzaum)
 
 </div>
 
